@@ -1,0 +1,22 @@
+test_many_duplicates (test_ost.DifferentialRandom.test_many_duplicates) ... ok
+test_medium_range (test_ost.DifferentialRandom.test_medium_range) ... ok
+test_mostly_distinct (test_ost.DifferentialRandom.test_mostly_distinct) ... ok
+test_all_equal_values (test_ost.EdgeCases.test_all_equal_values) ... ok
+test_empty_structure (test_ost.EdgeCases.test_empty_structure) ... ok
+test_invalid_keys (test_ost.EdgeCases.test_invalid_keys) ... ok
+test_k_out_of_bounds (test_ost.EdgeCases.test_k_out_of_bounds) ... ok
+test_negative_and_float_keys (test_ost.EdgeCases.test_negative_and_float_keys) ... ok
+test_single_element (test_ost.EdgeCases.test_single_element) ... ok
+test_delete_one_copy (test_ost.HandWorked.test_delete_one_copy) ... ok
+test_kth_and_rank (test_ost.HandWorked.test_kth_and_rank) ... ok
+test_sizes_after_rotations (test_ost.TreeStructure.test_sizes_after_rotations)
+Sorted insertion forces every kind of rotation; metadata must stay exact. ... ok
+test_two_children_deletion (test_ost.TreeStructure.test_two_children_deletion) ... ok
+test_two_children_with_duplicate_successor (test_ost.TreeStructure.test_two_children_with_duplicate_successor)
+The successor node carries cnt=3; its multiplicity must move with it. ... ok
+test_unbalanced_mode_keeps_sizes_correct (test_ost.TreeStructure.test_unbalanced_mode_keeps_sizes_correct) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.353s
+
+OK

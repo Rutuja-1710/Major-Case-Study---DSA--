@@ -1,0 +1,64 @@
+update_fraction,structure,rep,us_per_op,all_answers_match
+0.0,OST (AVL+sizes),0,1.96,True
+0.0,OST (AVL+sizes),1,1.882,True
+0.0,OST (AVL+sizes),2,1.951,True
+0.0,Sort per query,0,1302.547,True
+0.0,Sort per query,1,1282.739,True
+0.0,Sort per query,2,1302.102,True
+0.0,Sorted list + bisect,0,0.289,True
+0.0,Sorted list + bisect,1,0.286,True
+0.0,Sorted list + bisect,2,0.284,True
+0.1,OST (AVL+sizes),0,2.585,True
+0.1,OST (AVL+sizes),1,2.672,True
+0.1,OST (AVL+sizes),2,2.676,True
+0.1,Sort per query,0,1218.758,True
+0.1,Sort per query,1,1263.581,True
+0.1,Sort per query,2,1234.214,True
+0.1,Sorted list + bisect,0,0.493,True
+0.1,Sorted list + bisect,1,0.484,True
+0.1,Sorted list + bisect,2,0.489,True
+0.25,OST (AVL+sizes),0,3.732,True
+0.25,OST (AVL+sizes),1,3.779,True
+0.25,OST (AVL+sizes),2,3.74,True
+0.25,Sort per query,0,1002.069,True
+0.25,Sort per query,1,996.469,True
+0.25,Sort per query,2,992.666,True
+0.25,Sorted list + bisect,0,0.791,True
+0.25,Sorted list + bisect,1,0.786,True
+0.25,Sorted list + bisect,2,0.788,True
+0.5,OST (AVL+sizes),0,5.508,True
+0.5,OST (AVL+sizes),1,5.545,True
+0.5,OST (AVL+sizes),2,5.5,True
+0.5,Sort per query,0,690.414,True
+0.5,Sort per query,1,720.733,True
+0.5,Sort per query,2,691.0,True
+0.5,Sorted list + bisect,0,1.232,True
+0.5,Sorted list + bisect,1,1.236,True
+0.5,Sorted list + bisect,2,1.228,True
+0.75,OST (AVL+sizes),0,10.328,True
+0.75,OST (AVL+sizes),1,7.526,True
+0.75,OST (AVL+sizes),2,7.345,True
+0.75,Sort per query,0,365.413,True
+0.75,Sort per query,1,337.577,True
+0.75,Sort per query,2,332.505,True
+0.75,Sorted list + bisect,0,1.782,True
+0.75,Sorted list + bisect,1,1.8,True
+0.75,Sorted list + bisect,2,1.808,True
+0.9,OST (AVL+sizes),0,8.388,True
+0.9,OST (AVL+sizes),1,8.307,True
+0.9,OST (AVL+sizes),2,8.366,True
+0.9,Sort per query,0,146.244,True
+0.9,Sort per query,1,149.785,True
+0.9,Sort per query,2,148.756,True
+0.9,Sorted list + bisect,0,2.044,True
+0.9,Sorted list + bisect,1,2.055,True
+0.9,Sorted list + bisect,2,2.204,True
+1.0,OST (AVL+sizes),0,8.877,True
+1.0,OST (AVL+sizes),1,9.02,True
+1.0,OST (AVL+sizes),2,8.862,True
+1.0,Sort per query,0,24.186,True
+1.0,Sort per query,1,24.392,True
+1.0,Sort per query,2,24.237,True
+1.0,Sorted list + bisect,0,2.278,True
+1.0,Sorted list + bisect,1,2.307,True
+1.0,Sorted list + bisect,2,2.249,True

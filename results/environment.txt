@@ -1,0 +1,4 @@
+Python 3.9.6 (CPython)
+OS macOS-15.5-arm64-arm-64bit
+CPU cores 10
+Timer time.perf_counter, GC disabled while timing, seeds fixed in bench.py

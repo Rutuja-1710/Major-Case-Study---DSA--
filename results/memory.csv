@@ -1,0 +1,10 @@
+n,structure,structure_bytes,bytes_per_element,extra_bytes_during_one_kth
+1000,OST (AVL+sizes),77240,77.2,112
+1000,Sort per query,8888,8.9,12124
+1000,Sorted list + bisect,8888,8.9,112
+10000,OST (AVL+sizes),764420,76.4,140
+10000,Sort per query,85306,8.5,119252
+10000,Sorted list + bisect,85338,8.5,112
+100000,OST (AVL+sizes),7619676,76.2,168
+100000,Sort per query,801072,8.0,1198788
+100000,Sorted list + bisect,801072,8.0,112

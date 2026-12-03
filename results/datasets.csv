@@ -1,0 +1,7 @@
+dataset,n,distinct_keys,avl_height,build_ms,verified
+random distinct,20000,20000,17,166.6,True
+ascending,20000,20000,15,171.6,True
+descending,20000,20000,15,171.1,True
+all equal,20000,1,1,13.6,True
+10 distinct values,20000,10,4,35.3,True
+sawtooth,20000,1000,10,101.0,True

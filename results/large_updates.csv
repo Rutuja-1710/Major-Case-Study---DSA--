@@ -1,0 +1,19 @@
+n,structure,rep,us_per_update
+200000,OST (AVL+sizes),0,9.31
+200000,Sorted list + bisect,0,19.01
+200000,OST (AVL+sizes),1,11.3
+200000,Sorted list + bisect,1,19.68
+200000,OST (AVL+sizes),2,11.04
+200000,Sorted list + bisect,2,19.08
+500000,OST (AVL+sizes),0,9.55
+500000,Sorted list + bisect,0,51.8
+500000,OST (AVL+sizes),1,13.1
+500000,Sorted list + bisect,1,46.86
+500000,OST (AVL+sizes),2,12.89
+500000,Sorted list + bisect,2,47.61
+1000000,OST (AVL+sizes),0,10.31
+1000000,Sorted list + bisect,0,99.02
+1000000,OST (AVL+sizes),1,13.77
+1000000,Sorted list + bisect,1,91.57
+1000000,OST (AVL+sizes),2,13.57
+1000000,Sorted list + bisect,2,89.82

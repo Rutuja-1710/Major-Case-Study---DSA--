@@ -1,0 +1,9 @@
+n,variant,height,build_visits,mean_kth_visits,build_ms
+250,AVL,8,1995,8.0,1.25
+250,no rebalancing,250,31375,125.3,12.85
+500,AVL,9,4489,8.7,2.76
+500,no rebalancing,500,125250,250.3,52.31
+1000,AVL,10,9977,9.3,6.01
+1000,no rebalancing,1000,500500,500.3,212.57
+2000,AVL,11,21953,10.0,13.26
+2000,no rebalancing,2000,2001000,1000.3,877.51
